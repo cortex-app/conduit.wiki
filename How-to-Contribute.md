@@ -54,3 +54,8 @@ You can retrieve the User API Key by entering the following command:
 ```sh
 docker exec phorge_debug /usr/local/bin/get-api-token.sh
 ```
+
+After that, you can run unittest locally by this command:
+```sh
+PHABRICATOR_TOKEN=<api-token> PHABRICATOR_URL=http://127.0.0.1:8080/api/ pytest
+```
